@@ -2,7 +2,7 @@
 
 <h1 align="center">XIII</h1>
 
-<p align="center"><b>Un navigateur, un gestionnaire des tâches, un explorateur de fichiers et un enregistreur de jeux pour Windows 10 et 11, écrits en Rust.</b></p>
+<p align="center"><b>Un navigateur, un gestionnaire des tâches, un explorateur de fichiers, une bibliothèque de jeux et un enregistreur de jeux pour Windows 10 et 11, écrits en Rust.</b></p>
 
 <p align="center"><a href="../../releases/latest/download/XIII-testeurs.zip"><b>Télécharger la version d'essai</b></a></p>
 
@@ -13,6 +13,7 @@ Chaque application s'installe et se retire séparément, depuis le lanceur. Il c
 | **XIII-NV** | Le navigateur. [Ses versions](https://github.com/anthonyribeiropg-prog/XIIInav-versions/releases) |
 | **XIII-GT** | Le gestionnaire des tâches. [Ses versions](https://github.com/anthonyribeiropg-prog/XIIIgr-versions/releases) |
 | **XIII-EX** | L'explorateur de fichiers. [Ses versions](https://github.com/anthonyribeiropg-prog/XIIIexplorer-versions/releases) |
+| **XIII-GG** | La bibliothèque de jeux. [Ses versions](https://github.com/anthonyribeiropg-prog/XIII-GG-versions/releases) |
 | **XIII-RC** | L'enregistreur de jeux. [Ses versions](https://github.com/anthonyribeiropg-prog/XIII-RC-versions/releases) |
 
 C'est une version d'essai : mieux vaut un PC de rechange, ou une sauvegarde récente.
