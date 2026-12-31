@@ -1,3 +1,5 @@
+<p align="center"><img src="images/bureau.webp" width="100%" alt="Ton Bureau, à ton image : la barre des tâches de XIII-EX sur les quatre bords, ses verres, ses effets et ses widgets"></p>
+
 <p align="center"><img src="images/lanceur.webp" width="100%" alt="Le lanceur XIII, avec ses applications"></p>
 
 <h1 align="center">XIII</h1>
